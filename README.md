@@ -1,18 +1,75 @@
-# React + Vite
+# To-Do List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, polished to-do list application built with React and Vite. This repo is ready for GitHub and includes clear setup instructions, a short feature list, and guidance for contributing or customizing the app.
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This app is designed to help you manage tasks quickly and easily. It uses modern frontend tooling so you can run locally with a fast developer experience and extend the project later.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Add, remove, and mark tasks as complete
+- Clean React component structure
+- Fast Vite development server with hot reload
+- Basic ESLint setup for better code quality
 
-Note: This will impact Vite dev & build performances.
+## 🧰 Getting Started
 
-## Expanding the ESLint configuration
+### Install dependencies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Then open the URL shown in the terminal to use the app.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview the production build
+
+```bash
+npm run preview
+```
+
+## 📁 Project Structure
+
+- `src/` — application source code
+- `src/App.jsx` — main app component
+- `src/main.jsx` — React entry point
+- `src/index.css` — app styles
+- `public/` — static assets
+
+## 💡 Customize
+
+Feel free to add features like:
+
+- task categories or priorities
+- due dates and reminders
+- local storage persistence
+- mobile-friendly layout
+
+## 🤝 Contributing
+
+If you want to improve this project, you can:
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Open a pull request
+
+## 📚 Learn More
+
+- React: https://react.dev
+- Vite: https://vitejs.dev
+
+
